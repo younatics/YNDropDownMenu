@@ -76,4 +76,13 @@ private final class DelegateSpy: YNDropDownDelegate {
     func changeView(view: UIView, at index: Int) {}
     func alwaysSelected(at index: Int) {}
     func normalSelected(at index: Int) {}
+
+    func testMenuCreatedWithZeroFrameTakesItsHeightFromLayout() {
+        // Auto Layout users create the menu with a zero frame and size it later.
+        let menu = YNDropDownMenu(frame: .zero, dropDownViews: [UIView(frame: CGRect(x: 0, y: 0, width: 320, height: 100))], dropDownViewTitles: ["One"])
+        menu.frame = CGRect(x: 0, y: 0, width: 320, height: 38)
+        menu.layoutIfNeeded()
+        let button = menu.subviews.compactMap { $0 as? YNDropDownButton }.first
+        XCTAssertEqual(button?.frame.height, 38)
+    }
 }

@@ -424,7 +424,7 @@ open class YNDropDownMenu: UIView, YNDropDownDelegate {
         dropDownViews?[index] = view
         
         view.frame.size = CGSize(width: self.bounds.size.width, height: view.frame.size.height)
-        view.frame.origin.y = -view.frame.height + CGFloat(menuHeight)
+        view.frame.origin.y = CGFloat(menuHeight)
         view.isHidden = true
     }
     
@@ -612,6 +612,8 @@ open class YNDropDownMenu: UIView, YNDropDownDelegate {
     
     override open func layoutSubviews() {
         super.layoutSubviews()
+        // A menu sized by Auto Layout starts with a zero frame, so its height is only known here.
+        if !opened { menuHeight = bounds.height }
         layoutViews()
     }
 }

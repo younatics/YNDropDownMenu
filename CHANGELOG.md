@@ -1,4 +1,9 @@
 # Updates
+## [v4.1.1](https://github.com/younatics/YNDropDownMenu/releases/tag/4.1.1)
+* A menu created with a zero frame and sized by Auto Layout now takes its height from layout, so its labels are no longer pushed to the top edge (#33)
+* `changeView(view:at:)` no longer parks the new view behind the menu buttons (#20)
+* CocoaPods packaging is removed; install with Swift Package Manager (4.1.0 is the last version on CocoaPods trunk)
+
 ## [v4.1.0](https://github.com/younatics/YNDropDownMenu/releases/tag/4.1.0)
 * Raise the minimum deployment target to iOS 15.0 (Xcode 26/27 no longer build for iOS 13/14)
 
