@@ -44,3 +44,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
 
 }
 
+/// Owns the window of the app's one scene. The storyboard named in Info.plist fills it.
+class SceneDelegate: UIResponder, UIWindowSceneDelegate {
+    var window: UIWindow?
+}
