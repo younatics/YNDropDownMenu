@@ -1,8 +1,7 @@
 # YNDropDownMenu
 
 [![Swift Package Manager](https://img.shields.io/badge/Swift%20Package%20Manager-compatible-brightgreen.svg?style=flat)](https://www.swift.org/package-manager/)
-[![Version](https://img.shields.io/cocoapods/v/YNDropDownMenu.svg?style=flat)](http://cocoapods.org/pods/YNDropDownMenu)
-[![Platform](https://img.shields.io/badge/platform-iOS%2013.0%2B-lightgrey.svg?style=flat)](https://developer.apple.com/ios/)
+[![Platform](https://img.shields.io/badge/platform-iOS%2015.0%2B-lightgrey.svg?style=flat)](https://developer.apple.com/ios/)
 [![Swift 6.0](https://img.shields.io/badge/Swift-6.0-orange.svg?style=flat)](https://developer.apple.com/swift/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat)](https://github.com/younatics/YNDropDownMenu/blob/master/LICENSE)
 
@@ -17,7 +16,7 @@ The eligible dropdown menu for iOS, written in Swift 6, appears dropdown menu to
 
 ## Requirements
 
-`YNDropDownMenu` is written in Swift 6.0 and requires iOS 15.0 or later. The package manifest uses Swift tools 6.0, and the CocoaPods deployment target is iOS 15.0.
+`YNDropDownMenu` is written in Swift 6.0 and requires iOS 15.0 or later. Install it with Swift Package Manager (Swift tools 6.0).
 
 ## Installation
 
@@ -35,15 +34,6 @@ Or add it to your `Package.swift`:
 dependencies: [
     .package(url: "https://github.com/younatics/YNDropDownMenu.git", from: "4.0.0")
 ]
-```
-
-### CocoaPods
-
-YNDropDownMenu is available through [CocoaPods](http://cocoapods.org). To install
-it, simply add the following line to your Podfile:
-
-```ruby
-pod 'YNDropDownMenu', '~> 4.0.0'
 ```
 
 ## Usage
